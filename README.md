@@ -1,6 +1,6 @@
 # Adjutant LLC website
 
-Static website for **Adjutant LLC** (holding and management company), served by GitHub Pages at **adjutantio.com**. The domain and its DNS stay at Bluehost.
+Static website for **Adjutant LLC** (holding and management company), served by GitHub Pages at **adjutant888.com**. The domain and its DNS are at Bluehost.
 
 Plain HTML and CSS: no build step, no framework, no tracking.
 
@@ -38,12 +38,14 @@ Common edits:
 
 ## Domain setup (Bluehost DNS → GitHub Pages)
 
-In Bluehost: **Domains → adjutantio.com → DNS**.
+> As of 2026-11-26 the .com registry shows **adjutant888.com as not registered**. Register (or restore) it at Bluehost first.
 
-1. **A records for `@`**: delete the A record pointing to `50.6.3.220`, then add four A records:
-   `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
-2. **`www`**: change it to a CNAME pointing to `keyston7.github.io`
-3. **Do not touch** the `mail` A record, MX, SPF/DMARC TXT, or anything for email.
-4. In GitHub: repo **Settings → Pages → Custom domain** = `adjutantio.com` → Save. When the certificate is ready, tick **Enforce HTTPS**.
+1. In Bluehost, register or restore **adjutant888.com**, with domain privacy and auto-renew on.
+2. **Domains → adjutant888.com → DNS**:
+   - Four **A records** for `@`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` (remove any other `@` A record, such as a parking page)
+   - **`www`**: CNAME → `keyston7.github.io`
+   - Leave the MX, mail and TXT (SPF/DMARC) records alone if you set up email on the domain.
+3. In GitHub: repo **Settings → Pages → Custom domain** = `adjutant888.com` → Save. When the certificate is ready, tick **Enforce HTTPS**.
+4. Create the mailbox or forwarder **contact@adjutant888.com** (Bluehost Email or Google Workspace). The site's contact links use it.
 
-DNS changes can take up to an hour (TTL 3600).
+DNS changes can take up to an hour.
