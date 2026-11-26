@@ -32,7 +32,8 @@ Common edits:
 
 ## Compliance notes
 
-- Never describe a private fund's terms, returns or how to invest on this site. Block3Fund (Rule 506(b)) must not be generally solicited; Zion Ventures (506(c)) links to its own site.
+- Never describe a private fund's terms, returns or how to invest on this site. Block3Fund links to its own site; keep any offering material off public pages (a 506(b) fund cannot be generally solicited). Zion Ventures is listed without a link until its site is up.
+- Parkway Dispensary is cannabis retail: keep the 21+ wording and don't add product promotions here.
 - Keep the "no offer of securities" footer and `legal.html`.
 - Keep family, trust and holding-structure details off this site.
 
